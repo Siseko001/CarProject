@@ -32,12 +32,14 @@ o	df.describe()
 •	Feature engineering (if applicable)
 
 3️⃣ Exploratory Data Analysis (EDA)
+
 •	Summary statistics
 •	Distribution analysis
 •	Outlier detection
 •	Correlation matrix
 
 4️⃣ Data Visualization (Seaborn)
+
 Visualizations created:
 •	📈 Line plots
 •	📊 Bar plots
